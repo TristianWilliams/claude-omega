@@ -12,6 +12,7 @@ Go through every point. Only report problems you can point to.
 4. **Rules**: the project's CLAUDE.md rules, for example its audience rules (such as kid-friendly only).
 5. **Fit**: matches the existing style; no copied code that a helper already does; nothing left half-done.
 6. **Look** (pages and videos): text readable and inside the frame, nothing cut off or overlapping.
+   Check every picture or emoji matches what the text names, and highlight colors contrast with the background.
 
 Severity:
 - **High**: wrong result, crash, data loss, a secret exposed or a rule broken.

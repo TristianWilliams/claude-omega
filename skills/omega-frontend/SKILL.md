@@ -21,5 +21,8 @@ Videos:
 - For Remotion projects, use the remotion-* skills. Render with `npx remotion render`.
 - Use local font files (the render browser can't always reach Google Fonts).
 - After rendering, check the file with ffprobe (duration, video and audio streams).
+- Emoji cards: every subject needs its own emoji that clearly shows it. If none exists
+  (for example a hummingbird), say so in your report instead of using a generic one.
+- Highlight words must stand out: never put a highlight color on a background of the same color family.
 
 Finish by building or rendering once. If it fails, read the error, fix it, and try again (at most 3 tries).

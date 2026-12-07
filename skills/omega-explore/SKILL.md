@@ -18,4 +18,5 @@ Search in this order and stop as soon as you have proof:
 Rules:
 - Quote file:line or a URL for every claim.
 - Say "not found" rather than guess.
+- If the results will be shown with emoji or icons, only pick subjects that have their own emoji.
 - Keep the report short: the orchestrator only needs the answer and the proof.

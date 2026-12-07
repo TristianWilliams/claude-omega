@@ -12,6 +12,8 @@ description: How the Omega test worker finds and runs the right checks (unit tes
 2. **Run them**, fastest first: typecheck and lint, then unit tests, then the build.
    - Playwright test suites: add `--trace off`.
    - Set a timeout. If a run hangs, stop it and report it as hung.
+   - Long jobs (video renders, big builds): run ONE foreground command with a long timeout
+     (up to 10 minutes). Never push it to the background and never start Monitor or watcher tasks.
 3. **Videos**: `ffprobe` the file (duration, width, height, audio stream present).
    Pull 4 to 6 frames with ffmpeg and look at them for glitches, cut-off text or black frames.
 4. **Web pages**: open with Playwright, take a screenshot, and read the console errors.
