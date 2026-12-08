@@ -16,7 +16,11 @@ description: How the Omega test worker finds and runs the right checks (unit tes
      (up to 10 minutes). Never push it to the background and never start Monitor or watcher tasks.
 3. **Videos**: `ffprobe` the file (duration, width, height, audio stream present).
    Pull 4 to 6 frames with ffmpeg and look at them for glitches, cut-off text or black frames.
+   - Code that measures media: also run it on at least one real file, not only made-up test clips.
+     Measure stereo audio per channel; a mono mix can show clipping that is not there.
 4. **Web pages**: open with Playwright, take a screenshot, and read the console errors.
+   - Headless Chromium cannot play H.264 video, so a spinning video is not a page bug.
+     Check the poster image shows instead.
 
 Report:
 - PASS or FAIL with counts.

@@ -13,6 +13,13 @@ Go through every point. Only report problems you can point to.
 5. **Fit**: matches the existing style; no copied code that a helper already does; nothing left half-done.
 6. **Look** (pages and videos): text readable and inside the frame, nothing cut off or overlapping.
    Check every picture or emoji matches what the text names, and highlight colors contrast with the background.
+7. **Undo and rollback**: the "before" copy must be taken before the first change, not after. Follow every
+   way out (error half-way, some fixes worked and some did not) and check it ends in a working state.
+8. **Paths and URLs**: check them after decoding (`%2f`, `..`) and resolving, not as typed.
+9. **Money**: the budget check runs before each paid call, and a paid job that fails after it started is
+   still counted as spent. An unknown price is never counted as free.
+10. **Tests**: for each fix, check its test would fail without it (undo the fix in a scratch copy and run).
+    A test changed to expect new behavior: check the old expectation was not the bug's own test.
 
 Severity:
 - **High**: wrong result, crash, data loss, a secret exposed or a rule broken.

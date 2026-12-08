@@ -23,4 +23,6 @@ The orchestrator runs this after a big task. It rewrites the other Omega skills.
    - Log each fix with `log_mistake` in the lessons MCP.
    - Commit the changed SKILL.md files to the GitHub repo `TristianWilliams/claude-omega`
      under `skills/<skill>/SKILL.md` (Composio tool `GITHUB_COMMIT_MULTIPLE_FILES`, branch `main`).
+     Set the author and committer to a noreply address. If it returns 403, save each file with
+     `GITHUB_CREATE_OR_UPDATE_FILE_CONTENTS`.
 5. **Tell the orchestrator** which skills changed, in one line each.
